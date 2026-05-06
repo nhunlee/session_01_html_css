@@ -6,7 +6,7 @@
     justify-content: center;
     align-items: center;
     text-align: center;
-    background-color:rgb(82, 118, 202);
+    background-color:rgb(255, 148, 226);
     padding: 0 20px;
 }
 
@@ -18,7 +18,7 @@
 }
 
 .highlight-name{
-    color:rgb(231, 181, 93);
+    color:rgb(139, 208, 251);
 }
 
 .hero p {
