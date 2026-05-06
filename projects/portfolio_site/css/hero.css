@@ -6,7 +6,7 @@
     justify-content: center;
     align-items: center;
     text-align: center;
-    background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(139, 92, 246, 0.1));
+    background-color:rgb(82, 118, 202);
     padding: 0 20px;
 }
 
@@ -17,6 +17,10 @@
     margin-bottom: 0.5rem;
 }
 
+.highlight-name{
+    color:rgb(231, 181, 93);
+}
+
 .hero p {
     font-size: 1.25rem;
     color: var(--color-text);
@@ -25,8 +29,8 @@
 
 /* CTA Button & Hover Effect */
 .cta-button {
-    background-color: var(--color-primary);
-    color: white;
+    background-color:rgb(255, 255, 255);
+    color: rgb(30, 116, 255);
     padding: 15px 35px;
     border-radius: 5px;
     font-weight: 600;
@@ -45,4 +49,4 @@
     .hero h1 {
         font-size: 2.5rem;
     }
-}
+} 
