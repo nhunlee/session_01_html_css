@@ -26,19 +26,20 @@
 }
 
 .skill-progress {
-    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+    /* Đổi dải màu từ tím sang dải màu xanh dương (từ xanh nhạt sang xanh đậm) */
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    
     height: 100%;
-    width: 0; 
     border-radius: 10px;
-    transition: width 1.5s ease-out;
+    /* transition: width 1.5s ease-out; (nếu bạn có dòng này thì cứ giữ nguyên nhé) */
 }
 
 .skill-item {
-    margin-bottom: 1.5rem; /* Dòng này có thể bạn đã có */
-    width: 85%; /* Thêm dòng này: Giảm số này xuống (VD: 70%, 80%) để thanh ngắn lại */
+    margin-bottom: 1.5rem; 
+    width: 85%; 
 }
 
 .skills-section h2 {
-    text-align: center; /* Đưa chữ ra giữa */
-    margin-bottom: 3rem; /* Đẩy lưới kỹ năng xuống một chút cho thoáng */
+    text-align: center; 
+    margin-bottom: 3rem; 
 }
