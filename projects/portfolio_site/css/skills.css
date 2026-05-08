@@ -1,0 +1,44 @@
+.skills-section {
+    padding: 80px 0;
+    background-color: var(--color-light);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem; /* Khoảng cách giữa các cột/hàng */
+    max-width: 900px; /* Giới hạn độ rộng của toàn bộ phần kỹ năng */
+    margin: 0 auto; /* Tự động chia đều lề 2 bên để căn giữa màn hình */
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.skill-bar {
+    background: #e2e8f0;
+    border-radius: 10px;
+    height: 12px;
+    overflow: hidden;
+}
+
+.skill-progress {
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+    height: 100%;
+    width: 0; 
+    border-radius: 10px;
+    transition: width 1.5s ease-out;
+}
+
+.skill-item {
+    margin-bottom: 1.5rem; /* Dòng này có thể bạn đã có */
+    width: 85%; /* Thêm dòng này: Giảm số này xuống (VD: 70%, 80%) để thanh ngắn lại */
+}
+
+.skills-section h2 {
+    text-align: center; /* Đưa chữ ra giữa */
+    margin-bottom: 3rem; /* Đẩy lưới kỹ năng xuống một chút cho thoáng */
+}
