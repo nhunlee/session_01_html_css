@@ -2,11 +2,11 @@
 .hero {
     min-height: 100vh;
     display: flex;
-    flex-direction: column;
+    flex-direction: column; 
     justify-content: center;
     align-items: center;
     text-align: center;
-    background-color:rgb(255, 148, 226);
+    background-color:rgb(200, 106, 255);
     padding: 0 20px;
 }
 
@@ -18,7 +18,7 @@
 }
 
 .highlight-name{
-    color:rgb(139, 208, 251);
+    color:rgb(250, 204, 67);
 }
 
 .hero p {
@@ -32,7 +32,7 @@
     background-color:rgb(255, 255, 255);
     color: rgb(30, 116, 255);
     padding: 15px 35px;
-    border-radius: 5px;
+    border-radius: 100px;
     font-weight: 600;
     font-size: 1.1rem;
     transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
